@@ -1,0 +1,6 @@
+s1l 10000 s1l 10000
+S1 10000 S2 10000
+maxY 9943 maxX 9995 maxVal 8770
+sequential took 1.77396 sec
+maxY 9943 maxX 9995 maxVal 8770
+parallel took 0.665172 sec
